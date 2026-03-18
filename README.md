@@ -42,7 +42,46 @@
 1. 克隆仓库
 2. Chrome 扩展管理页开启开发者模式
 3. 加载已解压的扩展程序 → 选择 `bilibili-ai-summary` 目录
-4. 在设置页配置 AI API Key
+4. 点击扩展图标进入设置页，配置 AI API 密钥（见下方说明）
+
+### 🛠️ AI 服务配置指南
+
+扩展支持多种 AI 服务提供商，你需要获取对应的 API 密钥：
+
+#### 1. DeepSeek（推荐）
+- **官网**：[https://www.deepseek.com/](https://www.deepseek.com/)
+- **API文档**：[https://platform.deepseek.com/docs](https://platform.deepseek.com/docs)
+- **获取密钥**：登录控制台 → API Keys → 创建新密钥
+- **模型推荐**：`deepseek-chat` 或 `deepseek-reasoner`
+
+#### 2. 通义千问（阿里云百炼）
+- **官网**：[https://tongyi.aliyun.com/](https://tongyi.aliyun.com/)
+- **API文档**：[https://help.aliyun.com/zh/dashscope/developer-reference](https://help.aliyun.com/zh/dashscope/developer-reference)
+- **获取密钥**：阿里云控制台 → 百炼平台 → API-KEY管理
+- **模型推荐**：`qwen-plus`、`qwen-turbo` 或 `qwen-max`
+
+#### 3. OpenAI / GPT
+- **官网**：[https://platform.openai.com/](https://platform.openai.com/)
+- **API文档**：[https://platform.openai.com/docs](https://platform.openai.com/docs)
+- **获取密钥**：登录账户 → API Keys → Create new secret key
+- **模型推荐**：`gpt-4o-mini` 或 `gpt-4o`
+
+#### 4. 自定义端点
+支持任何兼容 OpenAI API 格式的第三方服务：
+- 填写完整的 API 端点 URL
+- 提供对应的模型名称
+- 确保服务支持流式响应（streaming）
+
+### ⚙️ 配置步骤
+
+1. 点击浏览器扩展图标
+2. 点击右上角齿轮图标进入设置页
+3. 选择 AI 服务提供商
+4. 填写 API 端点和密钥
+5. 保存设置
+6. 在 B站视频页点击「AI摘要」按钮开始使用
+
+> 💡 **提示**：API 密钥仅存储在本地浏览器中，不会上传到任何服务器
 
 ---
 
