@@ -1,0 +1,57 @@
+/* B站AI摘要 - Content Script 注入按钮样式 */
+
+.bili-ai-summary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #00a1d6, #0086b3);
+  color: #fff;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  vertical-align: middle;
+  line-height: 1;
+  height: 32px;
+  white-space: nowrap;
+}
+
+.bili-ai-summary-btn:hover {
+  background: linear-gradient(135deg, #00b5e5, #0098cc);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 161, 214, 0.3);
+}
+
+.bili-ai-summary-btn:active {
+  transform: translateY(0);
+}
+
+.bili-ai-summary-btn.loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.bili-ai-summary-btn svg {
+  flex-shrink: 0;
+}
+
+/* 浮动按钮 fallback */
+.bili-ai-summary-btn--floating {
+  position: fixed;
+  right: 20px;
+  bottom: 80px;
+  z-index: 99999;
+  padding: 8px 16px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  height: auto;
+  font-size: 14px;
+}
+
+.bili-ai-summary-btn--floating:hover {
+  box-shadow: 0 6px 16px rgba(0, 161, 214, 0.4);
+}

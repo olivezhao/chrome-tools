@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Qoder
+.qoder/
+
+# Chrome extension packaging
+*.crx
+*.pem
+*.zip
