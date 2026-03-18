@@ -192,7 +192,8 @@ async function fetchWithTimeout(url, options = {}, timeoutMs = 10000) {
       timeoutErr.code = 'TIMEOUT';
       throw timeoutErr;
     }
-    const networkErr = new Error('网络连接失败');
+    // 生产环境不暴露详细网络错误信息
+    const networkErr = new Error('网络连接失败，请检查网络设置');
     networkErr.code = 'NETWORK';
     throw networkErr;
   }

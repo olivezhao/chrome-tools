@@ -12,7 +12,15 @@
     "https://api.openai.com/*",
     "https://dashscope.aliyuncs.com/*"
   ],
-  "optional_host_permissions": ["https://*/*"],
+  "optional_host_permissions": [
+    "https://api.anthropic.com/*",
+    "https://api.anyscale.com/*",
+    "https://*.openai.azure.com/*",
+    "https://*.workers.dev/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
   "background": {
     "service_worker": "src/background/service-worker.js"
   },

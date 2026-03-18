@@ -18,7 +18,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     });
 
     // 通过 storage.session 传递任务参数给 SidePanel（可靠，无竞态）
-    const taskId = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    const taskId = `${Date.now()}-${crypto.randomUUID().slice(0, 8)}`;
     chrome.storage.session.set({
       currentTask: {
         bvid: message.bvid,

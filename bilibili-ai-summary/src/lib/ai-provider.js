@@ -140,7 +140,7 @@ export async function* generateSummary({ endpoint, apiKey, model, messages, sign
       throw err;
     }
 
-    const networkErr = new Error('网络连接失败');
+    const networkErr = new Error('网络连接失败，请检查网络设置');
     networkErr.code = 'NETWORK';
     throw networkErr;
   } finally {
